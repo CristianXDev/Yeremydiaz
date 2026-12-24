@@ -902,6 +902,97 @@ body.dark-mode .vertical-video-frame {
 }
 
 /* =========================================
+   SPONSORS / MARCAS COLABORADORAS
+========================================= */
+.sponsors-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 1.5rem 0;
+  overflow: hidden;
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.sponsors-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+
+.sponsors-track {
+  display: flex;
+  width: max-content;
+  animation: sponsorsScroll 22s linear infinite;
+}
+
+.sponsors-marquee:hover .sponsors-track {
+  animation-play-state: paused;
+}
+
+.sponsors-group {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  padding-right: 2.25rem;
+}
+
+.sponsor-item {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: var(--icon-box-bg);
+  border: 1px solid var(--card-border);
+  overflow: hidden;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.28s ease;
+}
+
+.sponsor-item-wide {
+  width: 132px;
+  height: 68px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  padding: 0 0.9rem;
+}
+
+.sponsor-item:hover {
+  transform: translateY(-2px) scale(1.04);
+  border-color: var(--card-border-hover);
+}
+
+.sponsor-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sponsor-logo-wide {
+  object-fit: contain;
+}
+
+@keyframes sponsorsScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sponsors-track {
+    animation: none;
+  }
+}
+
+/* =========================================
    RESPONSIVE
 ========================================= */
 @media (max-width: 767.98px) {
@@ -937,13 +1028,32 @@ body.dark-mode .vertical-video-frame {
 
 @media (max-width: 576px) {
   .hero-title {
-    font-size: 23vw;
-    line-height: 0.9;
+    font-size: 26vw;
+    line-height: 0.89;
   }
 
   .hero-portrait-pill {
-    width: 26vw;
-    height: 37vw;
+    width: 29.5vw;
+    height: 42vw;
+  }
+
+  .sponsors-card {
+    padding: 1.25rem 0;
+  }
+
+  .sponsors-group {
+    gap: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .sponsor-item {
+    width: 58px;
+    height: 58px;
+  }
+
+  .sponsor-item-wide {
+    width: 112px;
+    height: 58px;
   }
 
   .link-card-large,
