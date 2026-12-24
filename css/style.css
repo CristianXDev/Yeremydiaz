@@ -953,12 +953,9 @@ body.dark-mode .vertical-video-frame {
               border-color 0.28s ease;
 }
 
-.sponsor-item-wide {
-  width: 132px;
-  height: 68px;
-  border-radius: 999px;
+.sponsor-item-airtm {
   background-color: #ffffff;
-  padding: 0 0.9rem;
+  padding: 0.45rem;
 }
 
 .sponsor-item:hover {
@@ -973,7 +970,7 @@ body.dark-mode .vertical-video-frame {
   display: block;
 }
 
-.sponsor-logo-wide {
+.sponsor-logo-contain {
   object-fit: contain;
 }
 
@@ -1003,6 +1000,11 @@ body.dark-mode .vertical-video-frame {
     gap: 1rem;
     padding: 1.15rem 1.4rem;
     height: auto;
+  }
+
+  .link-card-large,
+  .link-card-row {
+    min-height: 92px;
   }
 
   .link-card-top {
@@ -1051,14 +1053,14 @@ body.dark-mode .vertical-video-frame {
     height: 58px;
   }
 
-  .sponsor-item-wide {
-    width: 112px;
-    height: 58px;
+  .sponsor-item-airtm {
+    padding: 0.35rem;
   }
 
   .link-card-large,
   .link-card-row {
     padding: 1rem 1.1rem;
+    min-height: 88px;
   }
 
   .link-icon-box {
